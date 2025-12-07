@@ -335,6 +335,6 @@ public class Main {
 
     public static String supprimerEspaces(String texte) {
 
-        return texte.replace(" ","");
+        return texte.toLowerCase().replace(" ", "");
     }
 }
